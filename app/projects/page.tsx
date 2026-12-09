@@ -1,23 +1,15 @@
-import { projects } from "@/lib/projects";
-import Link from "next/link";
 
-export const metadata = {
-    title: "Projects | My Site"
-};
+import { projects } from "@/lib/projects";
+import ProjectSearch from "./projects-search";
 
 export default function ProjectsPage() {
-    return (
-        <main className="p-8">
-            <h1 className="text-2xl font-bold">Projects</h1>
-            <ul className="mt-4 space-y-2">
-                {projects.map((p) => (
-                    <li key = {p.slug}>
-                        <Link href={`/projects/${p.slug}`} className="underline">
-                            {p.name}
-                        </Link>
-                    </li>
-                ))}
-            </ul>
-        </main>
-    );
+  return (
+    <main>
+      <h1>My Projects</h1>
+
+      <p>Here are some of my projects:</p>
+
+      <ProjectSearch projects={projects} />
+    </main>
+  );
 }

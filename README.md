@@ -45,3 +45,15 @@ Answers:
 
 3. Why must error.tsz start with "use client"?
     "use client" is needed because error.tsx uses client-side features. It allows the Try again button to work using the retry function.
+
+
+
+Answers:
+1. Which of your files are Client Components, and why?
+    The files that are client components are favorite-button and projects-search because these files are those that start with "use client" and these are the parts where the user can interact with.
+
+2. Why is your /projects page not a Client Component?
+    This page isn't a Client Component because it only reads and shows project data, it doesn't require user interaction
+
+3. How does the list get from the server page to the search box?
+    The server page passes the project list to the search box using props, allowing the Client Component to filter the projects.

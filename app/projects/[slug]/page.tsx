@@ -12,7 +12,7 @@ export default async function ProjectPage({
 }) {
     const {slug} = await params;
 
-    await new Promise((resolve) => setTimeout(resolve, 5000));
+    await new Promise((resolve) => setTimeout(resolve, 3000));
     
     if (slug === "broken" || slug === "error") {
         throw new Error("Demo error: This project failed to load. Please try again.");
